@@ -74,14 +74,26 @@ header{
 .Button-Mac{
     font-size: 30px;
     margin: 30px;
+    background-color: white;
+    border-radius: 30px;
 }
 
 
 .Button-discord{
     font-size: 30px;
     margin: 0px;
+    background-color: black;
+    border-radius: 30px;
+    color: white;
 }
 
+
+.button-accedi{
+    background-color: white;
+    border-radius: 30px;
+    border: 30px;
+    font-size: 32px;
+}
 
 .jumbotron{
     background-color: darkblue;
@@ -114,13 +126,18 @@ section{
 
 .small-col{
     flex-basis: 40%;
-    background-color: pink;
 }
 
 
 .full-col{
     flex-basis: 100%;
-    background-color: darkgreen;
+    
+}
+
+.btn-white{
+    background: #23272a;
+    color: white;
+
 }
 
 
@@ -169,16 +186,15 @@ footer{
     align-items: center;
     justify-content: space-between;
     margin-top: 30px;
-    background-color: lightblue;
 }
 
 
 .footer-bottom > *{
     padding: 5px 10px;
-    background-color: pink;
 }
 
 
-.logo, .bottone{
-    color: black
+.bottone{
+    background-color: #255ee9;
+    border-radius: 30px;
 }
